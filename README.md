@@ -1,47 +1,66 @@
-# Nomad Studio
+# nomad studio 🚐✌️
 
-A calm, all-in-one road trip planner and car-camping conversion studio, built for a 2013 Honda Civic LX sedan.
+```
+              ---------------------------------------------------
+            [  [      ] [      ] [      ] [      ] [      ]  [     ]\
+           [   [      ] [      ] [      ] [      ] [      ]  [      ] \
+          [    ---------------------------------------------------    ]
+          [                                                           ]
+          [          000000                                   [   ]   ]
+          [        00  11  00          o   o                  [   ]   ]
+          [       0    11    0        ooo ooo                 [   ]   ]
+          [       0    11    0         o 8 o         o        [  ;]   ]
+          [       0   -11\   0          ooo         ooo       [   ]   ]
+          [       0 -'  11 \ 0           1           o        [   ] [[]
+          [        00  11  00            1           1        [   ]   ]
+          [          000000              1           1        [   ]   ]
+          [-----------------------------------------------------------[]
+           [     ------                              ------         ]
+            ----[ 0000 ]----------------------------[ 0000 ]---------
+                 00  00                              00  00
+                  0000                                0000
+  -   -   -   -   -   -   -   -   -   -   -   -   -   -   -   -   -   -
+```
 
-**Live site:** https://brandonblueberry.github.io/nomad-studio/
+hey! this is my little road trip app. it plans the drive, finds places to crash for the night, and helps me turn my 2013 civic into a tiny rolling bedroom. it's free and it lives right in your browser.
 
-## What's inside
+### 👉 [hop in: brandonblueberry.github.io/nomad-studio](https://brandonblueberry.github.io/nomad-studio/)
 
-| App | What it does |
-| --- | --- |
-| Trip planner | Map with routing, stops (double-click to add), drive times, BLM / USFS / MVUM land layers, free-camping leads |
-| Trips | Every saved trip, with filter, backup and restore |
-| Camping | Camp Scout scoring and free camping options |
-| Field kit | Safety check-ins, daily living supplies, weather and closures |
-| Budget | Fuel and cost estimates for the current route |
-| Car studio | Interactive 3D Civic with an adjustable plywood bed, storage bays and trunk shelving, cost estimates and a measurement checklist |
-| Settings | Account, map provider, features, data and shortcuts |
+---
 
-## Accounts
+## what's in the van
 
-Anyone with the link can create a free account with an email and password. Trips and car designs sync to their account, so they open on any computer. Without an account, everything saves in the browser.
+- **trip planner**: double-click the map to drop a stop. it routes you, counts the miles and tells you how long you'll be driving. it can also show BLM and national forest land, so you can scope out spots to camp
+- **trips**: all your saved trips in one spot
+- **camping**: rate campsites and find free places to sleep
+- **field kit**: safety check-ins, water and food, weather, road closures
+- **budget**: roughly what gas is gonna cost you
+- **car studio**: a 3D civic you can spin around while you design the plywood bed, storage bays and trunk shelves. it even prices out the wood
+- **settings**: your account, map stuff, backups
 
-Accounts run on [Supabase](https://supabase.com)'s free plan. The site only holds the public project key; row-level security keeps each person's data private to them.
+quick keys: `⌘K` finds anything, `⌥1`–`⌥8` jumps between apps, `Esc` takes you home.
 
-**User list in Excel:** sign in as the admin (brandonfrinzi@gmail.com), open **Settings → People using Nomad Studio**, and click **Download users.xlsx**. The list is not stored in this repository because the repository is public.
+## accounts (free, no catch)
 
-### Setting up your own copy
+send a friend the link and they can make an account with just an email and a password. no confirmation email, nothing to install. their trips follow them to any computer. don't want an account? hit "continue without an account" and everything stays on that computer.
 
-1. Create a free Supabase project.
-2. In the SQL editor, run [`supabase-setup.sql`](supabase-setup.sql). Change the admin email in it first.
-3. In **Authentication → Sign In / Providers → Email**, turn off **Confirm email**. Supabase's free email service only reaches project members, so confirmation emails would not reach other people.
-4. Put your project URL and publishable (anon) key into the `CFG` line in `index.html`.
+the sign-in stuff runs on [supabase](https://supabase.com)'s free plan. everybody's data is locked to their own account.
 
-## Running it
+**the user list (excel):** sign in as the admin (brandonfrinzi@gmail.com), go to **settings → people using nomad studio**, and hit **download users.xlsx**. it's not stored in this repo, because this repo is public and nobody needs their email floating around on github.
 
-It is a single HTML file. Open `index.html` in Chrome, or use the live site. Maps, routing, fonts, the 3D library and accounts load from CDNs and need an internet connection.
+## running your own copy
 
-## Keyboard shortcuts
+1. make a free supabase project
+2. paste [`supabase-setup.sql`](supabase-setup.sql) into its SQL editor and run it (swap in your own admin email first)
+3. in **authentication → sign in / providers**, turn off **confirm email**. supabase's free emails only go to project members, so nobody else would ever get the confirmation
+4. drop your project URL and publishable key into the `CFG` line in `index.html`
 
-- `⌘K` search apps, trips and field kit sections
-- `⌥1`–`⌥8` jump to an app
-- `Esc` go home
-- Car studio: `1`–`6` camera views, `R` reset
+it's all one html file, so you can also just open `index.html` in chrome. maps, routes, fonts, the 3D car and accounts load from the internet, so you'll need wifi.
 
-## Important
+## the fine print ✌️
 
-Interior dimensions in the car studio are estimates, not Honda specifications. Verify every measurement in the car before cutting wood. Map layers show land ownership, not permission to camp.
+- the car studio's interior measurements are **guesses** until you check them with a tape measure. measure twice, cut once
+- a green blob on the map means public land. it doesn't mean you're allowed to camp there, so check the local rules
+- free supabase projects nap after about a week with nobody using them. if the site can't sign anyone in, log into supabase and hit **restore**
+
+peace, love and good roads 🌼
